@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "SteadyTrailcdb4",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
